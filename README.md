@@ -174,8 +174,8 @@ As listed in the **Our Team** section of `html/Home.html`:
 
 | Team Member | Role |
 | :--- | :--- |
-| **Yousef El-Basuony** | Web & Mobile Developer |
 | **Khaled Elsaeed** | Full Stack Developer |
+| **Yousef El-Basuony** | Web & Mobile Developer |
 | **Abdelrhman Elshinawy** | Backend Developer |
 | **Ahmed Mohamed** | Front-end Developer |
 
